@@ -21,11 +21,6 @@
     "name": "Çavdar Tesisat",
     "url": "https://sariyerbolgeservis.com.tr/",
     "telephone": "+905358457534",
-    "areaServed": [
-      {"@type": "City", "name": "İstanbul"},
-      {"@type": "AdministrativeArea", "name": "İstanbul Avrupa Yakası"},
-      {"@type": "AdministrativeArea", "name": "İstanbul Anadolu Yakası"}
-    ],
     "knowsAbout": ["Elektrik tesisatı", "Sıhhi tesisat", "Doğalgaz tesisatı", "Güvenlik kamerası sistemleri", "Bakım ve onarım"]
   }
   </script>
@@ -183,12 +178,6 @@
       display: grid; place-items: center; color: white; background: #20b96b; font-size: 27px;
       box-shadow: 0 10px 25px rgba(0,0,0,.2);
     }
-    .service-area { background: #fff; }
-    .area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-    .area-card { padding: 25px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
-    .area-card h3 { margin: 0 0 10px; font-size: 19px; }
-    .area-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
-    .area-note { margin: 18px auto 0; max-width: 760px; text-align: center; color: var(--muted); font-size: 13px; }
     @media (max-width: 900px) {
       .hero-inner { grid-template-columns: 1fr .8fr; gap: 25px; }
       .service-grid { grid-template-columns: repeat(2,1fr); }
@@ -219,7 +208,7 @@
       .service-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
       .service-card { padding: 20px 16px; }
       .service-card h3 { font-size: 16px; }
-      .about-grid, .contact-grid, .area-grid { grid-template-columns: 1fr; gap: 18px; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 18px; }
       .about-visual { min-height: 260px; }
       .about-points { grid-template-columns: 1fr; }
       .contact-card { padding: 22px; }
@@ -261,7 +250,6 @@
       <nav class="nav-links" id="navLinks">
         <a href="#anasayfa">Ana Sayfa</a>
         <a href="#hizmetler">Hizmetlerimiz</a>
-        <a href="#hizmet-bolgeleri">Hizmet Bölgeleri</a>
         <a href="#hakkimizda">Hakkımda</a>
         <a href="#iletisim">İletişim</a>
         <a class="nav-cta" href="tel:+905358457534">☎ Hemen Ara</a>
@@ -327,26 +315,6 @@
       </div>
     </section>
 
-    <section class="service-area" id="hizmet-bolgeleri">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Hizmet ağımız</span>
-          <h2 class="section-title">İstanbul Genelinde Hizmet</h2>
-          <p>Çavdar Tesisat olarak İstanbul'un Avrupa ve Anadolu yakalarında, bulunduğunuz ilçeye göre planlama yaparak elektrik, sıhhi tesisat, doğalgaz tesisatı ve kamera sistemleri işleriniz için hizmet sunuyoruz. Ulaşım ve işin kapsamına göre randevu bilgisi almak için bizi arayabilirsiniz.</p>
-        </div>
-        <div class="area-grid">
-          <article class="area-card">
-            <h3>Avrupa Yakası</h3>
-            <p>Arnavutköy, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Bayrampaşa, Beşiktaş, Beylikdüzü, Beyoğlu, Büyükçekmece, Çatalca, Esenler, Esenyurt, Eyüpsultan, Fatih, Gaziosmanpaşa, Güngören, Kağıthane, Küçükçekmece, Sarıyer, Silivri, Şişli, Sultangazi ve Zeytinburnu.</p>
-          </article>
-          <article class="area-card">
-            <h3>Anadolu Yakası</h3>
-            <p>Adalar, Ataşehir, Beykoz, Çekmeköy, Kadıköy, Kartal, Maltepe, Pendik, Sancaktepe, Sultanbeyli, Şile, Tuzla, Ümraniye ve Üsküdar.</p>
-          </article>
-        </div>
-        <p class="area-note">Hizmetin verilebilirliği, adresinize, işin türüne ve randevu planına göre telefonla teyit edilir.</p>
-      </div>
-    </section>
 
     <section id="hakkimizda">
       <div class="container about-grid">
@@ -379,7 +347,7 @@
         <div>
           <span class="eyebrow">Bize ulaşın</span>
           <h2 class="section-title">İhtiyacınız için<br>hemen iletişime geçin.</h2>
-          <p class="contact-copy">İstanbul genelindeki hizmet bölgelerimizde iş talebinizi iletmek ve adresinize uygun randevu bilgisi almak için bizi arayabilir ya da WhatsApp üzerinden yazabilirsiniz.</p>
+          <p class="contact-copy">İş talebinizi iletmek ve hizmetlerimiz hakkında bilgi almak için bizi arayabilir ya da WhatsApp üzerinden yazabilirsiniz.</p>
         </div>
         <div class="contact-card">
           <div class="contact-row">
