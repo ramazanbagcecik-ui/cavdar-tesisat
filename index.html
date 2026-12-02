@@ -3,9 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Çavdar Tesisat - Elektrik işleri, sıhhi tesisat ve kamera montaj, tamir ve bakım hizmetleri. Gökhan Çavdar: 0535 845 75 34.">
+  <meta name="description" content="Çavdar Tesisat; İstanbul genelinde elektrik, sıhhi tesisat, doğalgaz tesisatı ve güvenlik kamerası montaj, bakım ve onarım hizmetleri sunar. Gökhan Çavdar: 0535 845 75 34.">
   <meta name="theme-color" content="#101820">
-  <title>Çavdar Tesisat | Elektrik, Sıhhi Tesisat ve Kamera Sistemleri</title>
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sariyerbolgeservis.com.tr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Çavdar Tesisat">
+  <meta property="og:title" content="Çavdar Tesisat | İstanbul Geneli Teknik Servis">
+  <meta property="og:description" content="İstanbul genelinde elektrik, sıhhi tesisat, doğalgaz tesisatı ve kamera sistemleri hizmetleri.">
+  <meta property="og:url" content="https://sariyerbolgeservis.com.tr/">
+  <title>Çavdar Tesisat | İstanbul Geneli Elektrik ve Tesisat Hizmetleri</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Çavdar Tesisat",
+    "url": "https://sariyerbolgeservis.com.tr/",
+    "telephone": "+905358457534",
+    "areaServed": [
+      {"@type": "City", "name": "İstanbul"},
+      {"@type": "AdministrativeArea", "name": "İstanbul Avrupa Yakası"},
+      {"@type": "AdministrativeArea", "name": "İstanbul Anadolu Yakası"}
+    ],
+    "knowsAbout": ["Elektrik tesisatı", "Sıhhi tesisat", "Doğalgaz tesisatı", "Güvenlik kamerası sistemleri", "Bakım ve onarım"]
+  }
+  </script>
   <style>
     :root {
       --ink: #101820;
@@ -160,6 +183,12 @@
       display: grid; place-items: center; color: white; background: #20b96b; font-size: 27px;
       box-shadow: 0 10px 25px rgba(0,0,0,.2);
     }
+    .service-area { background: #fff; }
+    .area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .area-card { padding: 25px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+    .area-card h3 { margin: 0 0 10px; font-size: 19px; }
+    .area-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+    .area-note { margin: 18px auto 0; max-width: 760px; text-align: center; color: var(--muted); font-size: 13px; }
     @media (max-width: 900px) {
       .hero-inner { grid-template-columns: 1fr .8fr; gap: 25px; }
       .service-grid { grid-template-columns: repeat(2,1fr); }
@@ -190,7 +219,7 @@
       .service-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
       .service-card { padding: 20px 16px; }
       .service-card h3 { font-size: 16px; }
-      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 30px; }
+      .about-grid, .contact-grid, .area-grid { grid-template-columns: 1fr; gap: 18px; }
       .about-visual { min-height: 260px; }
       .about-points { grid-template-columns: 1fr; }
       .contact-card { padding: 22px; }
@@ -232,6 +261,7 @@
       <nav class="nav-links" id="navLinks">
         <a href="#anasayfa">Ana Sayfa</a>
         <a href="#hizmetler">Hizmetlerimiz</a>
+        <a href="#hizmet-bolgeleri">Hizmet Bölgeleri</a>
         <a href="#hakkimizda">Hakkımda</a>
         <a href="#iletisim">İletişim</a>
         <a class="nav-cta" href="tel:+905358457534">☎ Hemen Ara</a>
@@ -245,7 +275,7 @@
         <div>
           <span class="eyebrow">Çavdar Tesisat'a hoş geldiniz</span>
           <h1>İşiniz emin<br>ellerde, <span>çözüm</span><br>yanınızda.</h1>
-          <p class="hero-copy">Elektrik, sıhhi tesisat ve kamera sistemleri montaj, tamir ve bakım hizmetleri için bizimle iletişime geçin.</p>
+          <p class="hero-copy">İstanbul genelinde elektrik, sıhhi tesisat, doğalgaz tesisatı ve kamera sistemleri montaj, bakım ve onarım hizmetleri için bizimle iletişime geçin.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="tel:+905358457534">☎  Şimdi Ara</a>
             <a class="btn btn-outline" href="#hizmetler">Hizmetleri İncele →</a>
@@ -297,6 +327,27 @@
       </div>
     </section>
 
+    <section class="service-area" id="hizmet-bolgeleri">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Hizmet ağımız</span>
+          <h2 class="section-title">İstanbul Genelinde Hizmet</h2>
+          <p>Çavdar Tesisat olarak İstanbul'un Avrupa ve Anadolu yakalarında, bulunduğunuz ilçeye göre planlama yaparak elektrik, sıhhi tesisat, doğalgaz tesisatı ve kamera sistemleri işleriniz için hizmet sunuyoruz. Ulaşım ve işin kapsamına göre randevu bilgisi almak için bizi arayabilirsiniz.</p>
+        </div>
+        <div class="area-grid">
+          <article class="area-card">
+            <h3>Avrupa Yakası</h3>
+            <p>Arnavutköy, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Bayrampaşa, Beşiktaş, Beylikdüzü, Beyoğlu, Büyükçekmece, Çatalca, Esenler, Esenyurt, Eyüpsultan, Fatih, Gaziosmanpaşa, Güngören, Kağıthane, Küçükçekmece, Sarıyer, Silivri, Şişli, Sultangazi ve Zeytinburnu.</p>
+          </article>
+          <article class="area-card">
+            <h3>Anadolu Yakası</h3>
+            <p>Adalar, Ataşehir, Beykoz, Çekmeköy, Kadıköy, Kartal, Maltepe, Pendik, Sancaktepe, Sultanbeyli, Şile, Tuzla, Ümraniye ve Üsküdar.</p>
+          </article>
+        </div>
+        <p class="area-note">Hizmetin verilebilirliği, adresinize, işin türüne ve randevu planına göre telefonla teyit edilir.</p>
+      </div>
+    </section>
+
     <section id="hakkimizda">
       <div class="container about-grid">
         <div class="about-visual">
@@ -328,7 +379,7 @@
         <div>
           <span class="eyebrow">Bize ulaşın</span>
           <h2 class="section-title">İhtiyacınız için<br>hemen iletişime geçin.</h2>
-          <p class="contact-copy">Hizmetlerimiz hakkında bilgi almak veya iş talebinizi iletmek için bizi arayabilir ya da WhatsApp üzerinden mesaj gönderebilirsiniz.</p>
+          <p class="contact-copy">İstanbul genelindeki hizmet bölgelerimizde iş talebinizi iletmek ve adresinize uygun randevu bilgisi almak için bizi arayabilir ya da WhatsApp üzerinden yazabilirsiniz.</p>
         </div>
         <div class="contact-card">
           <div class="contact-row">
@@ -341,7 +392,7 @@
           </div>
           <div class="contact-row">
             <span class="contact-row-icon">✉</span>
-            <div><small>Hizmetler</small><strong>Elektrik • Sıhhi Tesisat • Kamera</strong></div>
+            <div><small>Hizmetler</small><strong>Elektrik • Sıhhi Tesisat • Doğalgaz • Kamera</strong></div>
           </div>
           <div class="contact-buttons">
             <a class="btn btn-primary" href="tel:+905358457534">☎ Ara</a>
@@ -355,7 +406,7 @@
   <footer>
     <div class="container footer-inner">
       <span>© <span id="year"></span> <strong>Çavdar Tesisat</strong>. Tüm hakları saklıdır.</span>
-      <span>Gökhan Çavdar | 0535 845 75 34</span>
+      <span>İstanbul geneli hizmet | Gökhan Çavdar | 0535 845 75 34</span>
     </div>
   </footer>
 
