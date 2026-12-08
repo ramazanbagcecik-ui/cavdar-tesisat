@@ -231,6 +231,53 @@
       position: relative; z-index: 1; display: block; width: 58px; height: 3px;
       border-radius: 3px; background: var(--orange);
     }
+
+/* WhatsApp neon ışık efekti */
+.btn-whatsapp {
+    position: relative;
+    isolation: isolate;
+    z-index: 1;
+    animation: whatsapp-parilti 2s ease-in-out infinite;
+}
+
+.btn-whatsapp::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border-radius: inherit;
+    background: conic-gradient(
+        #00ff66,
+        #00ccff,
+        #00ff66,
+        #aaff00,
+        #00ff66
+    );
+    z-index: -1;
+    animation: whatsapp-donus 3s linear infinite;
+}
+
+@keyframes whatsapp-donus {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes whatsapp-parilti {
+    50% {
+        box-shadow: 0 0 15px #00ff66,
+                    0 0 25px #00ff66;
+    }
+}
+
+/* Hareket azaltma tercihi */
+@media (prefers-reduced-motion: reduce) {
+    .btn-whatsapp,
+    .btn-whatsapp::before {
+        animation: none;
+    }
+}
+
+    
   </style>
 </head>
 <body>
