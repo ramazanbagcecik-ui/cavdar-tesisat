@@ -179,9 +179,12 @@
       box-shadow: 0 10px 25px rgba(0,0,0,.2);
     }
     
-/* Sabit WhatsApp logosuna dönen neon ışık */
+/* WhatsApp sade neon halka */
 .whatsapp-float {
     isolation: isolate;
+    box-shadow:
+        0 0 12px rgba(32, 185, 107, .55),
+        0 0 25px rgba(32, 185, 107, .3);
 }
 
 .whatsapp-float::before {
@@ -190,41 +193,40 @@
     inset: -5px;
     border-radius: 50%;
     background: conic-gradient(
-        #00ff66,
-        #00ccff,
-        #a020f0,
-        #ffff00,
-        #00ff66
+        from 0deg,
+        transparent 0deg,
+        transparent 285deg,
+        #00ff80 330deg,
+        #ffffff 350deg,
+        transparent 360deg
     );
     z-index: -1;
-    animation: whatsapp-logo-donus 3s linear infinite;
+    animation: whatsapp-halka 2.5s linear infinite;
 }
 
-.whatsapp-float {
-    animation: whatsapp-logo-parilti 2s ease-in-out infinite;
+.whatsapp-float::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    background: #20b96b;
+    z-index: -1;
 }
 
-@keyframes whatsapp-logo-donus {
+@keyframes whatsapp-halka {
     to {
         transform: rotate(360deg);
     }
 }
 
-@keyframes whatsapp-logo-parilti {
-    50% {
-        box-shadow: 0 0 15px #00ff66,
-                    0 0 25px #00ccff;
-    }
-}
-
 @media (prefers-reduced-motion: reduce) {
-    .whatsapp-float,
     .whatsapp-float::before {
         animation: none;
     }
 }
 
-    @media (max-width: 900px) {
+    
+  @media (max-width: 900px) {
       .hero-inner { grid-template-columns: 1fr .8fr; gap: 25px; }
       .service-grid { grid-template-columns: repeat(2,1fr); }
       .about-grid { gap: 35px; }
