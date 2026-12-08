@@ -303,6 +303,28 @@
         animation: none;
     }
 }
+    
+/* Sadece Şimdi Ara butonu */
+.simdi-ara-ozel {
+    animation: simdi-ara-isik 1.8s ease-in-out infinite;
+}
+
+@keyframes simdi-ara-isik {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(242,140,40,.3);
+    }
+    50% {
+        box-shadow: 0 0 15px rgba(242,140,40,.8),
+                    0 0 28px rgba(242,140,40,.5);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .simdi-ara-ozel {
+        animation: none;
+    }
+}
+
 
 
  </style>
@@ -339,7 +361,7 @@
           <h1>İşiniz emin<br>ellerde, <span>çözüm</span><br>yanınızda.</h1>
           <p class="hero-copy">İstanbul genelinde elektrik, sıhhi tesisat, doğalgaz tesisatı ve kamera sistemleri montaj, bakım ve onarım hizmetleri için bizimle iletişime geçin.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="tel:+905358457534">☎  Şimdi Ara</a>
+         <a class="btn btn-primary simdi-ara-ozel" href="tel:+905358457534">☎ Şimdi Ara</a>
             <a class="btn btn-outline" href="#hizmetler">Hizmetleri İncele →</a>
           </div>
         </div>
